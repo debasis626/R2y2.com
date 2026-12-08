@@ -1,0 +1,6 @@
+{
+  "name": "R2Y2 Desktop Portal",
+  "description": "High-speed R2Y2 Sites web app with instant refresh and PC desktop viewport mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
